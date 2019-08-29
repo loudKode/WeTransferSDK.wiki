@@ -1,6 +1,9 @@
 Welcome to the WeTransferSDK wiki!
 
 `Download:`[https://github.com/loudKode/WeTransferSDK/releases](https://github.com/loudKode/WeTransferSDK/releases)
+`NuGet:`
+[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.WeTransferSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.WeTransferSDK)<br>
+
 # Functions:
 [https://github.com/loudKode/WeTransferSDK/blob/master/IClient.cs](https://github.com/loudKode/WeTransferSDK/blob/master/IClient.cs)
 
